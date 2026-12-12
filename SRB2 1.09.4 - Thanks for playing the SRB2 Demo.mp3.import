@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cp8aqivvctr6c"
+path="res://.godot/imported/SRB2 1.09.4 - Thanks for playing the SRB2 Demo.mp3-15a7710aab5f3f6f57b79b8973756671.mp3str"
+
+[deps]
+
+source_file="res://SRB2 1.09.4 - Thanks for playing the SRB2 Demo.mp3"
+dest_files=["res://.godot/imported/SRB2 1.09.4 - Thanks for playing the SRB2 Demo.mp3-15a7710aab5f3f6f57b79b8973756671.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

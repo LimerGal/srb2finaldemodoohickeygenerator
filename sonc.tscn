@@ -1,0 +1,157 @@
+[gd_scene format=3 uid="uid://dtp2a5kku5ulr"]
+
+[ext_resource type="Script" uid="uid://do3j666tmhskp" path="res://node_2d.gd" id="1_mhs31"]
+[ext_resource type="Texture2D" uid="uid://dq0xxnsxed5yy" path="res://sonc/SONCDEND.png" id="2_dsu20"]
+[ext_resource type="Texture2D" uid="uid://dj23d0jkijjeb" path="res://sonc/DEHAND1.png" id="3_nf07p"]
+[ext_resource type="Texture2D" uid="uid://mgg6yk42ml5o" path="res://sonc/DEHAND2.png" id="4_rrpi2"]
+[ext_resource type="Texture2D" uid="uid://bdg7615d834c8" path="res://sonc/DEHAND3.png" id="5_osymd"]
+[ext_resource type="Script" uid="uid://b6l5bqjxsbcfp" path="res://sprite_2d.gd" id="6_3o3md"]
+[ext_resource type="Texture2D" uid="uid://j7xfqa14sh6n" path="res://sonc/MOUTA0.png" id="7_446qs"]
+[ext_resource type="Texture2D" uid="uid://lexk4jopnbll" path="res://sonc/MOUTB0.png" id="8_go47u"]
+[ext_resource type="Texture2D" uid="uid://ccovk53dniyhc" path="res://sonc/MOUTC0.png" id="9_bhad3"]
+[ext_resource type="Texture2D" uid="uid://daey1cx7yseud" path="res://sonc/MOUTE0.png" id="10_b0ylq"]
+[ext_resource type="AudioStream" uid="uid://cp8aqivvctr6c" path="res://SRB2 1.09.4 - Thanks for playing the SRB2 Demo.mp3" id="11_4v8lb"]
+[ext_resource type="Texture2D" uid="uid://b82umya85otuw" path="res://sonc/DEBLINK1.png" id="12_y8qru"]
+[ext_resource type="Texture2D" uid="uid://vx3e0r3mxcf8" path="res://sonc/DEBLINK2.png" id="13_qxhs8"]
+[ext_resource type="Script" uid="uid://rwkm62wjo3cm" path="res://eyes.gd" id="14_8pi8w"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yl6mp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_nf07p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_rrpi2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_osymd")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 15.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"new_animation",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_i34iy"]
+animations = [{
+"frames": [],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_446qs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_go47u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_bhad3")
+}],
+"loop": 1,
+"name": &"talk",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_446qs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_go47u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_b0ylq")
+}],
+"loop": 1,
+"name": &"talko",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jcfcc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_y8qru")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_y8qru")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_y8qru")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_y8qru")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_y8qru")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_y8qru")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_y8qru")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_y8qru")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_y8qru")
+}, {
+"duration": 0.1,
+"texture": ExtResource("12_y8qru")
+}, {
+"duration": 0.1,
+"texture": ExtResource("13_qxhs8")
+}, {
+"duration": 0.1,
+"texture": ExtResource("12_y8qru")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=1608396611]
+script = ExtResource("1_mhs31")
+
+[node name="Soncdend" type="Sprite2D" parent="." unique_id=1479122579]
+texture_filter = 1
+scale = Vector2(3.5, 3.5)
+texture = ExtResource("2_dsu20")
+
+[node name="hand" type="AnimatedSprite2D" parent="." unique_id=840698595]
+visible = false
+texture_filter = 1
+position = Vector2(-170, 77)
+scale = Vector2(3.5, 3.5)
+sprite_frames = SubResource("SpriteFrames_yl6mp")
+frame = 2
+frame_progress = 1.0
+script = ExtResource("6_3o3md")
+
+[node name="talking2" type="AnimatedSprite2D" parent="." unique_id=1894452481]
+texture_filter = 1
+position = Vector2(-26, -20)
+scale = Vector2(3.5, 3.5)
+sprite_frames = SubResource("SpriteFrames_i34iy")
+animation = &"talk"
+
+[node name="talking" type="AudioStreamPlayer2D" parent="." unique_id=1805961159]
+stream = ExtResource("11_4v8lb")
+bus = &"mouth"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=384533244]
+texture_filter = 1
+position = Vector2(-89.4, -80.5)
+scale = Vector2(3.4999995, 3.4843745)
+sprite_frames = SubResource("SpriteFrames_jcfcc")
+frame_progress = 0.9506317
+script = ExtResource("14_8pi8w")
+
+[connection signal="animation_finished" from="hand" to="hand" method="_on_animation_finished"]

@@ -1,0 +1,175 @@
+[gd_scene format=3 uid="uid://cg8wpb2iaau4"]
+
+[ext_resource type="Script" uid="uid://dn68we5p17dsc" path="res://control.gd" id="1_ee4bf"]
+[ext_resource type="Script" uid="uid://omp1sxyokp8v" path="res://loadfile.gd" id="2_kbped"]
+[ext_resource type="Script" uid="uid://ymri5ixwwnrb" path="res://button_3.gd" id="3_fj5cn"]
+[ext_resource type="Script" uid="uid://dm5euuyr3ovdh" path="res://GO.gd" id="4_iy58a"]
+
+[node name="Control" type="Control" unique_id=112064369]
+z_index = 8
+layout_mode = 3
+anchors_preset = 0
+offset_top = 1000.0
+offset_right = 40.0
+offset_bottom = 1040.0
+script = ExtResource("1_ee4bf")
+
+[node name="TextEdit" type="TextEdit" parent="." unique_id=1598913488]
+z_index = 10
+layout_mode = 0
+offset_left = 5.0
+offset_top = 4.0
+offset_right = 688.0
+offset_bottom = 491.0
+text = "THANKS FOR PLAYING THE SRB2 
+DEMO. THIS IS THE LAST RELEASE
+BEFORE THE FINAL GAME COMES 
+OUT, BUT HERE ARE SEVERAL
+THINGS YOU CAN DO TO 
+TIDE YOU OVER.
+
+1) VISIT THE SRB2 Website 
+at www.srb2.org for 
+news and updates.
+
+2) poke around the addons
+section of the website.
+
+3) stop by the #SRB2FUN
+chatroom at irc.esper.net
+
+Returning to the title screen.."
+placeholder_text = "write talking text here..
+press the go button when youre ready"
+
+[node name="Button2" type="Button" parent="." unique_id=385107693]
+z_index = 10
+layout_mode = 0
+offset_left = 5.0
+offset_top = 507.0
+offset_right = 117.0
+offset_bottom = 642.0
+text = "LOAD FILE"
+script = ExtResource("2_kbped")
+
+[node name="FileDialog" type="FileDialog" parent="Button2" unique_id=563708501]
+oversampling_override = 1.0
+title = "Open a File"
+position = Vector2i(0, 36)
+ok_button_text = "OK"
+file_mode = 0
+access = 2
+filters = PackedStringArray("*.mp3")
+
+[node name="Button3" type="Button" parent="." unique_id=960783889]
+z_index = 10
+layout_mode = 0
+offset_left = 127.0
+offset_top = 507.0
+offset_right = 220.0
+offset_bottom = 577.0
+text = "LOAD BGM"
+script = ExtResource("3_fj5cn")
+
+[node name="FileDialog" type="FileDialog" parent="Button3" unique_id=742388384]
+oversampling_override = 1.0
+title = "Open a File"
+position = Vector2i(0, 36)
+ok_button_text = "OK"
+file_mode = 0
+access = 2
+filters = PackedStringArray("*.mp3")
+
+[node name="Button" type="Button" parent="." unique_id=1393523426]
+z_index = 10
+layout_mode = 0
+offset_left = 233.0
+offset_top = 505.0
+offset_right = 379.0
+offset_bottom = 642.0
+text = "GO!"
+script = ExtResource("4_iy58a")
+
+[node name="CheckBox" type="CheckBox" parent="." unique_id=1979091178]
+z_index = 100
+layout_mode = 0
+offset_left = 386.0
+offset_top = 507.0
+offset_right = 580.0
+offset_bottom = 561.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+text = "add a 2 second pause
+b4 starting"
+
+[node name="CheckBox3" type="CheckBox" parent="." unique_id=1659563456]
+z_index = 100
+layout_mode = 0
+offset_left = 386.0
+offset_top = 571.0
+offset_right = 580.0
+offset_bottom = 625.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+text = "hide text if audio isnt
+playing"
+
+[node name="CheckBox2" type="CheckBox" parent="." unique_id=886864532]
+z_index = 100
+layout_mode = 0
+offset_left = 586.0
+offset_top = 522.0
+offset_right = 688.0
+offset_bottom = 553.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+text = "play BGM"
+
+[node name="Label" type="Label" parent="." unique_id=1023504609]
+z_index = 100
+layout_mode = 0
+offset_left = 696.0
+offset_top = 20.0
+offset_right = 1047.0
+offset_bottom = 622.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 12
+text = "CREDITS:
+
+program created by LimerGal
+
+lipsync code based on code from sharb's Baldi's 
+Basics Godot Port
+
+art, original ending, and default audio by SSNTails(?)
+
+MISC.
+
+Sonic Robo Blast 2 by Sonic Team JR.
+
+All other copyrighted material mentioned or used goes to
+their respective owners. I am not responsible for anything 
+harmful made using the program.
+
+HOME to hide this menu, PGUP to show the menu again
+
+TILDA to pull sonic's hand in/out
+
+F2 changes mouth movement (ahs to ohs)
+
+F3 reloads the program
+
+load file allows you to change the vocal file
+load bgm allows you to add background noise (with 
+play bgm checked)
+
+program version 1.01 (www.github.com/putactuallinkhere)"
+
+[connection signal="pressed" from="Button2" to="Button2" method="_on_pressed"]
+[connection signal="file_selected" from="Button2/FileDialog" to="Button2" method="_on_FileDialog_file_selected"]
+[connection signal="pressed" from="Button3" to="Button3" method="_on_pressed"]
+[connection signal="file_selected" from="Button3/FileDialog" to="Button3" method="_on_FileDialog_file_selected"]
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
+[connection signal="toggled" from="CheckBox" to="Button" method="_on_check_box_toggled"]
+[connection signal="toggled" from="CheckBox2" to="Button" method="_on_check_box_2_toggled"]

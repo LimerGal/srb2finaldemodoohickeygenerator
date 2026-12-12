@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://b4s5wa5l70j5f"]
+
+[ext_resource type="Script" uid="uid://b6ojqej88js78" path="res://talking.gd" id="1_cdwrt"]
+[ext_resource type="PackedScene" uid="uid://cg8wpb2iaau4" path="res://control.tscn" id="2_ocjox"]
+[ext_resource type="PackedScene" uid="uid://dtp2a5kku5ulr" path="res://sonc.tscn" id="3_5fcah"]
+[ext_resource type="FontFile" uid="uid://dwowpitgv3aig" path="res://sonic-2-system.otf" id="4_5fcah"]
+[ext_resource type="Script" uid="uid://dvrtuljv0wx3h" path="res://tut.gd" id="7_5fcah"]
+[ext_resource type="Script" uid="uid://cosa7vfuv545r" path="res://text.gd" id="12_oggca"]
+[ext_resource type="Texture2D" uid="uid://cqpas36kehvp7" path="res://Screenshot 2026-08-11 210915.png" id="16_74gl3"]
+
+[node name="Node2D" type="Node2D" unique_id=1667141310]
+script = ExtResource("1_cdwrt")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1797161578]
+offset_left = -18.0
+offset_top = -12.0
+offset_right = 1160.0
+offset_bottom = 689.0
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=1576072194]
+z_index = 1
+offset_left = -18.0
+offset_top = -12.0
+offset_right = 528.0
+offset_bottom = 689.0
+color = Color(1, 0.5647059, 0.12156863, 1)
+
+[node name="Control" parent="." unique_id=112064369 instance=ExtResource("2_ocjox")]
+
+[node name="Node2D" parent="." unique_id=1608396611 instance=ExtResource("3_5fcah")]
+position = Vector2(836, 332.5)
+
+[node name="Label" type="Label" parent="." unique_id=527821984]
+z_index = 15
+offset_left = 10.0
+offset_top = -1.0
+offset_right = 740.0
+offset_bottom = 653.0
+theme_override_colors/font_color = Color(0.9098039, 0.9098039, 0.9098039, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/line_spacing = -15
+theme_override_constants/paragraph_spacing = 0
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_fonts/font = ExtResource("4_5fcah")
+theme_override_font_sizes/font_size = 47
+text = "THANKS FOR PLAYING THE SRB2 
+DEMO. THIS IS THE LAST RELEASE
+BEFORE THE FINAL GAME COMES 
+OUT, BUT HERE ARE SEVERAL
+THINGS YOU CAN DO TO 
+TIDE YOU OVER.
+
+1) VISIT THE SRB2 Website 
+at www.srb2.org for 
+news and updates.
+
+2) poke around the addons
+section of the website.
+
+3) stop by the #SRB2FUN
+chatroom at irc.esper.net
+
+Returning to the title screen.."
+script = ExtResource("12_oggca")
+
+[node name="Screenshot20260811210915" type="Sprite2D" parent="." unique_id=817388262]
+visible = false
+position = Vector2(522.625, 323.625)
+scale = Vector2(0.5977759, 0.6031047)
+texture = ExtResource("16_74gl3")
+
+[node name="bpm" type="AudioStreamPlayer2D" parent="." unique_id=2042139988]
+
+[node name="ColorRect3" type="ColorRect" parent="." unique_id=1122091928]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label2" type="Label" parent="." unique_id=1964860434]
+modulate = Color(0, 0, 0, 1)
+offset_left = 830.0
+offset_top = 25.0
+offset_right = 975.0
+offset_bottom = 48.0
+text = "press pgup to edit"
+script = ExtResource("7_5fcah")
