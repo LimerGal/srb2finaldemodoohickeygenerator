@@ -25,7 +25,7 @@ their respective owners. I am not responsible for anything
 harmful made using the program.
 
 
-
+could you tell i copied this straight from the program
 
 
 
@@ -42,10 +42,3 @@ harmful made using the program.
 
 # why is your source code so gosh darn cluttered
 im sorry im sorry please this code is very very very old and i dont know how to organize things pleaes eplease leave me alone
-
-could you tell i copied this straight from the program
-
-
-load file allows you to change the vocal file
-load bgm allows you to add background noise (with 
-play bgm checked
