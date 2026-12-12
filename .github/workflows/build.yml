@@ -11,7 +11,11 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        platform: [Windows Desktop, Web]
+        include:
+          - platform: Windows Desktop
+            file: srb2finaldemo.exe
+          - platform: Web
+            file: index.html
     steps:
       - uses: actions/checkout@v4.1.4
         with:
