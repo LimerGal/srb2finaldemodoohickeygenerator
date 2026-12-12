@@ -7,6 +7,9 @@ open the project in Godot 4.7.1, and simply go to Project>Export>Export All. its
 # ...AI?
 nope! made with my bare hands and an HP laptop.
 
+# RUNNING FROM ARTIFACTS (windows)
+rename "srb2finaldemo" to "srb2finaldemo.exe". i dunno why it does that please dont ask me
+
 # CREDITS
 
 program created by LimerGal
